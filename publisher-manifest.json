@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "21bba0c54ff24ca5a7440962",
+  "owner": "pcndypfb",
+  "repo": "page-86664ffafbc089232b936392",
+  "title": "J20",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "86664ffafbc089232b936392",
+      "a": "J20",
+      "b": "2027最新官网",
+      "entity": "J20",
+      "brand": "J20",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ea72214b02ac9d1765328924e0dbe4de01d49b14edd4dda9cd6d831241986e2a",
+      "content": {
+        "primary_entity": "J20",
+        "keyword1": "J20",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "J20 客户端覆盖常见桌面与移动系统，按设备选择对应版本即可。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "先确认设备数量与流量需求，再对照三档套餐选定月付或年付。",
+          "AI_CLOSING_TITLE": "按需选套餐",
+          "AI_DESCRIPTION": "，J20 提供基础版、旗舰版与团队版三档订阅，月付与年付并行，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，适合个人、家庭与小型团队按需选择。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度与线路类型三个方向，快速判断哪一档 J20 套餐更贴近日常使用。",
+          "AI_FEATURES_TITLE": "选择 J20 的要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，先数清常用设备再决定。",
+          "AI_FEATURE_TEXT_2": "每月流量从 100GB 到 1000GB，重度流媒体与游戏用户优先考虑旗舰版及以上。",
+          "AI_FEATURE_TEXT_3": "年付比月付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期使用。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量额度",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从选定套餐到客户端完成订阅配置，按三步走即可开始使用 J20。",
+          "AI_GUIDE_TITLE": "使用 J20 三步",
+          "AI_HERO_INTRO": "J20 面向跨境访问场景提供多档订阅，流量、设备数与线路类型按套餐区分，可结合个人或团队的使用强度挑选合适方案。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏加速",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备。三档均支持年付优惠。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先根据设备数量和月流量需求，在基础版、旗舰版与团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认系统版本与设备数量是否符合所选套餐，避免超出在线设备限制。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅信息，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "J20 订阅方案",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "J20 的套餐价格分别是多少？",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月。按年付分别约为 ¥150、¥350、¥850，折算后更划算。",
+          "AI_FAQ_QUESTION_2": "每个套餐支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台设备同时在线。可根据常用设备数量选择对应档位。",
+          "AI_FAQ_QUESTION_3": "旗舰版与基础版有哪些区别？",
+          "AI_FAQ_ANSWER_3": "旗舰版流量为每月 300GB，高于基础版的 100GB，同时提供 IPLC 专线优化与全节点原生流媒体解锁，并支持 5 台设备在线。",
+          "AI_FAQ_QUESTION_4": "如何为不同设备选择客户端？",
+          "AI_FAQ_ANSWER_4": "先确认设备类型与操作系统，再选择对应版本的客户端。安装后按照该客户端的订阅导入步骤完成配置即可。",
+          "AI_FAQ_QUESTION_5": "按年付与按月付有什么区别？",
+          "AI_FAQ_ANSWER_5": "两种付费方式提供的套餐内容一致，按年付的折算价格低于按月逐月支付，适合确定长期使用的用户。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vvbnmm.cn",
+    "host": "vvbnmm.cn"
+  },
+  "file_hashes": {
+    "index.html": "744e801b11b45a5e63a32ccec2e26d34325d7182ee6c3522763b2375ef792176",
+    "sitemap.xml": "c8ae4612e0ae496bca80001678672d8e1a9ef8944186aa49361729b1ce663bdc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f40e8406e0fd0a1d8bd2303dac93d0da67ecb83642874f3a97fb793604af73ec",
+    "robots.txt": "028c9cb34144dbbfc7ef364fabf94061d4c90648e1a27c38ef7db2f8d9572696",
+    "60e6e6dfd08cfb15fc7b3d42b74f83c6.txt": "70c4efedc3a2387b05ffb763440c294519b7be54039f80c9699190ce49d136ec"
+  },
+  "revision": "e4348113bb73255a151bf79d2f976100f0b1e30a8742a4d09144be71e44094b7"
+}
